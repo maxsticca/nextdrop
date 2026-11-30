@@ -21,7 +21,7 @@ You’ll need an **Apple silicon Mac**, **macOS 13 or later**, and a **Nextcloud
 
 Download the `AppleSilicon.zip` file from the latest release, extract it, and move `NextDrop.app` to Applications. Quit the app before replacing an older copy. The **Guide** button opens the included Italian or English guide. Use **Check for Updates** to find newer releases and install them manually.
 
-## Credits
+#### Credits
 
 Created by **Massimiliano “Maxfe@r” Sticca** · [www.sticca.it](https://www.sticca.it/)
 
