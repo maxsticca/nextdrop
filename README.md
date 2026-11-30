@@ -6,7 +6,6 @@
 
 When your Nextcloud folder in Finder stops updating or macOS File Provider stalls, NextDrop lets you keep uploading. It sends files and folders directly to your Nextcloud server from their original location, without staging a second copy in the local sync folder.
 
-**[Download NextDrop for Apple silicon](https://github.com/maxsticca/nextdrop/releases/latest)**
 
 ## What you can do
 
