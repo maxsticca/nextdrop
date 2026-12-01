@@ -6,6 +6,14 @@
 
 When your Nextcloud folder in Finder stops updating or macOS File Provider stalls, NextDrop lets you keep uploading. It sends files and folders directly to your Nextcloud server from their original location, without staging a second copy in the local sync folder.
 
+## Download for Mac
+
+NextDrop requires an **Apple silicon Mac** and a **Nextcloud account**.
+
+| macOS | Release | Upload recovery |
+| --- | --- | --- |
+| macOS Tahoe 26 or later | [NextDrop 1.5](https://github.com/maxsticca/nextdrop/releases/tag/v1.5) | Resume saved uploads after restarting the app or Mac |
+| macOS Sequoia 15 | [NextDrop 1.2.1](https://github.com/maxsticca/nextdrop/releases/tag/v1.2.1) | Original upload workflow |
 
 ## What you can do
 
@@ -17,9 +25,9 @@ When your Nextcloud folder in Finder stops updating or macOS File Provider stall
 
 ## Install and update
 
-You’ll need an **Apple silicon Mac**, **macOS 13 or later**, and a **Nextcloud account**.
+Download the `AppleSilicon.zip` file under **Assets** on the release page, extract it, and move `NextDrop.app` to Applications. Quit the app before replacing an older copy. The **Guide** button opens the included Italian or English guide.
 
-Download the `AppleSilicon.zip` file from the latest release, extract it, and move `NextDrop.app` to Applications. Quit the app before replacing an older copy. The **Guide** button opens the included Italian or English guide. Use **Check for Updates** to find newer releases and install them manually.
+From version 1.2.1, **Check for Updates** selects the newest release compatible with the macOS version on your Mac. Download and install it manually from GitHub.
 
 #### Credits
 
