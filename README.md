@@ -31,6 +31,10 @@ Download the `AppleSilicon.zip` file under **Assets** on the release page, extra
 
 From version 1.2.1, **Check for Updates** selects the newest release compatible with the macOS version on your Mac. Download and install it manually from GitHub.
 
+### First launch on macOS
+
+If macOS says it can’t verify NextDrop, click **Done**. If you downloaded the ZIP from this repository and trust the copy, open **System Settings → Privacy & Security**, find the NextDrop notice, click **Open Anyway**, and confirm. These releases use a local signature and have no Apple notarization. [Apple’s instructions](https://support.apple.com/en-us/102445) · [Istruzioni Apple in italiano](https://support.apple.com/it-it/102445).
+
 #### Credits
 
 Created by **Massimiliano “Maxfe@r” Sticca** · [www.sticca.it](https://www.sticca.it/)
