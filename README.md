@@ -12,10 +12,10 @@ NextDrop requires an **Apple silicon Mac** and a **Nextcloud account**.
 
 | macOS | Release | Upload recovery |
 | --- | --- | --- |
-| macOS Tahoe 26 or later | [NextDrop 1.5](https://github.com/maxsticca/nextdrop/releases/tag/v1.5) | Resume saved uploads after restarting the app or Mac |
+| macOS Tahoe 26 or later | [NextDrop 1.6](https://github.com/maxsticca/nextdrop/releases/tag/v1.6) | Pause after the current file and resume saved uploads |
 | macOS Sequoia 15 | [NextDrop 1.2.1](https://github.com/maxsticca/nextdrop/releases/tag/v1.2.1) | Original upload workflow |
 
-> **Upgrading from NextDrop 1.2?** Its update notice may offer 1.2.1 even on macOS Tahoe. If your Mac runs Tahoe 26 or later, you can install [NextDrop 1.5](https://github.com/maxsticca/nextdrop/releases/tag/v1.5) directly. On Sequoia 15, choose 1.2.1.
+> **Upgrading from NextDrop 1.2?** Its update notice may offer 1.2.1 even on macOS Tahoe. If your Mac runs Tahoe 26 or later, you can install [NextDrop 1.6](https://github.com/maxsticca/nextdrop/releases/tag/v1.6) directly. On Sequoia 15, choose 1.2.1.
 
 ## What you can do
 
